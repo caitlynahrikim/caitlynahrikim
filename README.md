@@ -6,6 +6,6 @@
 - 👩🏻‍💻 I have built projects using Python (pandas, scikit-learn, NumPy), Java, SQL, Node.js, x86/IA32 Assembly (NASM), and Tableau
 - 🌱 Currently diving deeper into **Machine Learning** and **Computer Vision**
 - 📚 Spring '26 coursework: Intro to Computation, Multiple Regression, Data and the US Criminal Legal System, Research Design and Analysis
-- 📫 How to reach me: [LinkedIn](www.linkedin.com/in/caitlynakim)
+- 📫 How to reach me: caitlynakim@gmail.com | [LinkedIn](www.linkedin.com/in/caitlynakim)
 
 Explore my projects below to see some of my recent work!🌟
